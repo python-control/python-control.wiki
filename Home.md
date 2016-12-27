@@ -1,3 +1,10 @@
-Welcome to the python-control wiki!
+Welcome to the python-control developers wiki!
 
-* [Package documentation](http://python-control.readthedocs.org/)
+This wiki contains information for developers of the python-control package.  Use this wiki document design decisions and other information about the package that is not contained elsewhere.  _Please note that user documentation does_ not _belong here._  All user documentation should go in the user manual that is part of the distribution.
+
+Developer documentation:
+* [[Release instructions]] - what needs to be done to release a new version of the package
+
+User documentation:
+* [Sourceforge home](http://python-control.sf.net) - home page for the python-control package
+* [Package documentation](http://python-control.readthedocs.org/) - latest documentation on [readthedogs.org](http://readthedocs.org)
