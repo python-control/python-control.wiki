@@ -1,0 +1,74 @@
+This page contains information for developers on the past and future releases for the package.  For each release, the major changes are listed.  Each release should (eventually) have its own page describing the detailed changes that are included for that release.
+
+Release naming conventions: starting with release 0.7.0, we use the major.minor.revision numbering convention for releases:
+* The revision number is incremented when minor bugs are fixed.  All previous code should function without change.
+* The minor number is incremented when minor features or significant fixes have been added.
+* The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
+
+# Upcoming releases (planned)
+
+## python-control 0.8.0
+* Updates to support SciPy-1.0.0 updates to the `scipy.signal` module that is used for some python-control functions.
+* Support for `numpy` data types (int32, int64, etc) in all python-control functions.
+
+# Current release
+
+## python-control 0.7.0 (23 Oct 2015)
+* Fixes to docstrings and examples (multiple)
+* Bug fix to gain margin calculation for phase crossing through zero
+* `c2d` functionality added for MIMO state-space systems
+* Faster versions of `freqresp` for transfer functions and state space models
+* Fixed bug in `dare` so that it returns stabilizing solution
+* Faster version of `force_response` (`lsim`)
+* Installation via pip and conda
+* Gain vector now optional in `root_locus`
+
+# Past releases 
+## python-control 0.6d (23 Mar 2014)
+* Fixed a bug in dime.py that caused errors when using method `tustin` or `zoh`.
+* Improved stability margin calculations, including support for FRD systems.
+* Minimal realization support for transfer functions and state space systems.
+* New MATLAB-like functions: `append`, `connect`, `minreal`
+* Increased python3 compatibility.
+
+## python-control 0.6c (3 Nov 2012)
+* Support for discrete time systems using the 'timebase' variable `dt`.  For continuous systems `dt = 0` and for discrete time systems `dt = sampling time`.  If `dt = None`, timebase is not specified and can be either discrete or continuous time.  System compositions (`series`, `parallel`, `feedback`) requires matching timebases (with automatic conversion if one timebase is `None` and the other is specified).
+* There is now a frequency response data (`FRD`) subclass contributed by Rene van Paassen.  For now, the frequency vectors of different `FRD` objects need to match; no interpolation / clipping yet.
+* There is now a `mineral` function for computing minimal transfer functions (by removing pole zero cancellations), contributed by Rene van Paassen.
+
+* Improved support for python 3.x: the current version should run in python 2.6+ (tested in 2.7) and python 3.x (tested in 3.2).  I haven't yet tested slycot in python 3.x, but the functions that don't require slycot (most SISO calculations) are working.
+
+
+## python-control 0.5c (6 Oct 2011)
+* Bode and Nyquist plot enhancements that allows matplotlib keywords to be passed through functions for more flexible setting of line styles (thanks to Kevin Davies for the initial code).  Nyquist plots now allow labeling of frequency points via the `labelFreq` keyword (code contributed by Kevin Davies).
+* Fixed problems in `tf2ss` conversions when there are poles with multiplicity > 1.  This was generating lots of errors in the unit tests (properly, as it turns out, since there was a bug!).
+* Added `acker` function from Roberto Bucher
+* Improved unit testing with fewer warnings and error messages.  Substantial modifications to `convert_test.py` that included fixing bugs in the unit test code and the conversion code (as noted above).
+
+## python-control 0.5a (7 Aug 2011)
+* Updated time responses functions: `step_response`, `initial_response`, `impulse_response` and `forced_response`, along with MATLAB compatible versions (`step`, `initial`, `impulse`, `lsim`).  Handles MIMO systems by allowing choice of input and output.
+* Added a phase_plot command that can be used to generate rudimentary phase portraits for 2D nonlinear systems (similar to the plots in Chapter 4 of Feedback Systems).  See `examples/geneticswitch.py` for an example.
+* Updated many function names to be more consistent with python coding style.  So StepResponse is now step_response.  MATLAB module (`control.matlab`) interfaces are unaffected (continue to use `step`).
+* New function to compute frequencies at which transfer function crosses real axis (phase_crossover_frequencies). Contributed by Steffen Waldherr 
+
+## python-control 0.4c (19 Jun 2011)
+* Added matrix solvers from LTH (Ola Johnsson, Jerker Nordh, Bjorn Olofsson, Vanessa Romero Segovia.  These implement the `lyap`, `dlyap`, `care` and `dare` functions using `slycot`.
+* Added `tfvis`, Simple GUI application for visualizing how the poles/zeros of the transfer function effects the Bode, Nyquist and step response of a SISO system.  Contributed by Vanessa Romero Segovia, Ola Johnsson, Jerker Nordh.
+
+## python-control 0.4b (2 Apr 2011)
+* Initial implementation of model reduction functions: `hsvd`, `modred`, `balred`, courtesy of Brandt Belson, Steve Brunton, Kevin Chen, and Lauren Padilla.
+* Changes to (eventually) support MIMO transfer functions.  These should be transparent to users of the MATLAB interface (control.matlab), but control functions now use a separate class structure.  Courtesy randt Belson, Steve Brunton, Kevin Chen, and Lauren Padilla.
+* Updated functionality for Nichols charts, courtesy Allan McInnes.
+
+* Improvements in unwrap function, courtesy Sawyer Fuller.
+## python-control 0.3d (12 Feb 2011)
+* New function: rlocus(), courtesy Ryan Krauss 
+* New function: pade(), courtesy Sawyer Fuller 
+* New functions: nichols(), ngrid(), courtesy Allan McInnes 
+* Added `lsim` wrapper to allow systems with poles at origin.  Still need to fix this for step() and impulse()
+
+## python-control 0.3c (10 June 2010)
+* Added `place` and `lqr` commands, using the SLICOT library (via Enrico Avventi's `slycot` wrappers).  LQR works on MIMO systems.
+* Frequency range for Bode plots are now computed using the poles and zeros of the system.
+* Bode plots can how accept a list of systems: `bode(sys1, ..., sysN)`
+* Put in docstrings for all user accessible functions
