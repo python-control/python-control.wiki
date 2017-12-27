@@ -3,6 +3,7 @@ Welcome to the python-control developers wiki!
 This wiki contains information for developers of the python-control package.  Use this wiki document design decisions and other information about the package that is not contained elsewhere.  _Please note that user documentation does_ not _belong here._  All user documentation should go in the user manual that is part of the distribution.
 
 Developer documentation:
+* [[Release notes]] - information on past and future releases of the package
 * [[Release instructions]] - what needs to be done to release a new version of the package
 
 User documentation:
