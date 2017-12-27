@@ -10,7 +10,8 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 ## python-control 0.8.0
 * Support for SciPy-1.0.0 updates to the `scipy.signal` module that is used for some python-control functions ([PR #170](https://github.com/python-control/python-control/pull/170)).
 * Support for `numpy` data types (int32, int64, etc) in all python-control functions [planned]
-* List of [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aclosed+milestone%3A0.8.0+is%3Apr) associated with this release.
+* List of closed [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aclosed+milestone%3A0.8.0+is%3Apr) associated with this release.
+* List of open [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+milestone%3A0.8.0+is%3Apr) associated with this release. \[delete this entry when released\]
 
 # Current release
 
