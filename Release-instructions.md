@@ -18,7 +18,8 @@ We assume that the release candidate is in the master branch, with all pull requ
 ## Tag release
 
 1. Create an annotated tag in git: `git tag -a x.y.z -m "python-control version x.y.z"
-2. Update [[release notes]] page:
+2. Mark all pull requests contained in the release with the milestone associated with the release
+3. Update [[release notes]] page:
    * Move release description from `Current release` to `Past releases`
    * Move release documentation for specified release from `Upcoming releases` to `Current release`
    * If `Upcoming releases` is empty, create a new entry titled `python-control TBD`
