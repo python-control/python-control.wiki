@@ -29,3 +29,4 @@ We assume that the release candidate is in the master branch, with all pull requ
 1. pypi
 2. conda
 3. readthedocs
+4. python-control-announce
