@@ -4,17 +4,24 @@ This page contains the information that you need in order to make a release of t
 
 We assume that the release candidate is in the master branch, with all pull requests associated with the release merged.
 
-1. Verify that all unit tests execute properly (Travis CI)
+1. Verify that all unit tests execute properly (Travis CI + local)
+   * Linux: check build status at https://travis-ci.org/python-control/python-control/builds (master)
+   * MacOs: check that tests pass on local machine using `python setup test` for Python 2.7 and Python 3.5, with and without Slycot.
+   * Verify that all checks pass for all variants
 2. Verify that documentation builds properly (BuildTheDocs)
+   * Check build status at https://readthedocs.org/projects/python-control/builds/
+   * Inspect documentation for [latest release](http://python-control.readthedocs.io/en/latest/) to verify that it looks OK
 3. Update the release description in [[release notes]] to capture major changes
+   * Summarize major changes since last release
+   * Last summary entry should contain links to pull requests that are part of the release, as well as list of all issues that were included in the release
 
 ## Tag release
 
 1. Create an annotated tag in git: `git tag -a x.y.z -m "python-control version x.y.z"
 2. Update [[release notes]] page:
-  * Move release description from `Current release` to `Past releases`
-  * Move release documentation for specified release from `Upcoming releases` to `Current release`
-  * If `Upcoming releases` is empty, create a new entry titled `python-control TBD`
+   * Move release description from `Current release` to `Past releases`
+   * Move release documentation for specified release from `Upcoming releases` to `Current release`
+   * If `Upcoming releases` is empty, create a new entry titled `python-control TBD`
 
 ## Deploy release
 
