@@ -32,9 +32,13 @@ We assume that the release candidate is in the master branch, with all pull requ
    * Build Windows, OS X and Linux version and upload to PyPI \[How?\]
    * Create the source distribution and upload to PyPI: 
       - git clean -xfd
-      - python setup.py sdist --formats=gztar,zip
-      - upload to PyPi \[How?\] Recommended tool for uploading is: https://github.com/pypa/twine
+      - python setup.py sdist --formats=gztar
+      - upload to PyPi using [twine](https://github.com/pypa/twine): twine upload dist/*
 2. **readthedocs**: The documentation on ReadTheDocs (http://pywavelets.readthedocs.org) will have been automatically generated, so no actions need to be taken for documentation.
 3. **conda-forge**: Send a PR with the new version number and sha256 hash of the source release to https://github.com/conda-forge/control-feedstock.
+    * Fork control-feedstock to your account and make changes in your fork
+    * Update `recipe/meta.yml`: change the version number, sha256 hash, and reset the build number to 0
+    * If there have been changes to the conda build process, you may need to do more extensive edits to `meta.yaml`
+    * Push changes back to your github account and generate a pull request.
 4. **github**: On the project’s GitHub page, click the releases tab and then press the “Draft a new release” button to create a release from the appropriate tag.
 5. **python-control-announce**: Send release announcements to python-control-announce@sourceforge.com
