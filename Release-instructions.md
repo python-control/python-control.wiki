@@ -35,7 +35,7 @@ We assume that the release candidate is in the master branch, with all pull requ
       - python make_version.py
       - python setup.py sdist --formats=gztar
       - upload to PyPi using [twine](https://github.com/pypa/twine): twine upload dist/*
-2. **readthedocs**: The documentation on ReadTheDocs (http://pywavelets.readthedocs.org) will have been automatically generated, so no actions need to be taken for documentation.
+2. **readthedocs**: The documentation on ReadTheDocs (http://python-control.readthedocs.org) will have been automatically generated, so no actions need to be taken for documentation.
 3. **conda-forge**: Send a PR with the new version number and sha256 hash of the source release to https://github.com/conda-forge/control-feedstock.
     * Fork control-feedstock to your account and make changes in your fork
     * Update `recipe/meta.yml`: change the version number, sha256 hash, and reset the build number to 0
