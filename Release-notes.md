@@ -6,7 +6,9 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
+## python-control 0.8.1
 
+# Current release
 ## python-control 0.8.0
 * Updated and corrected docstrings ([PR #198](https://github.com/python-control/python-control/pull/198), [PR #216](https://github.com/python-control/python-control/pull/216))
 * Better support for MIMO systems in `pole()` and `zero()` functions ([PR #205](https://github.com/python-control/python-control/pull/205), [PR #206](https://github.com/python-control/python-control/pull/206))
@@ -19,7 +21,7 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
   * List of open [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+milestone%3A0.8.0+is%3Apr) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/v0.7.0...0.8.0) associated with this release
 
-# Current release
+# Past releases 
 
 ## python-control 0.7.0 (23 Oct 2015)
 * Fixes to docstrings and examples (multiple)
@@ -32,7 +34,6 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * Gain vector now optional in `root_locus`
 * List of [commits](https://github.com/python-control/python-control/compare/v0.6d...0.7.0) associated with this release
 
-# Past releases 
 ## python-control 0.6d (23 Mar 2014)
 * Fixed a bug in dime.py that caused errors when using method `tustin` or `zoh`.
 * Improved stability margin calculations, including support for FRD systems.
