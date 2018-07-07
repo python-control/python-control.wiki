@@ -32,6 +32,7 @@ We assume that the release candidate is in the master branch, with all pull requ
    * Build Windows, OS X and Linux version and upload to PyPI \[How?\]
    * Create the source distribution and upload to PyPI: 
       - git clean -xfd
+      - python make_version.py
       - python setup.py sdist --formats=gztar
       - upload to PyPi using [twine](https://github.com/pypa/twine): twine upload dist/*
 2. **readthedocs**: The documentation on ReadTheDocs (http://pywavelets.readthedocs.org) will have been automatically generated, so no actions need to be taken for documentation.
