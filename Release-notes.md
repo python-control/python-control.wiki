@@ -9,7 +9,7 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 ## python-control 0.8.1
 
 # Current release
-## python-control 0.8.0
+## python-control 0.8.0 (7 Jul 2018)
 * Updated and corrected docstrings ([PR #198](https://github.com/python-control/python-control/pull/198), [PR #216](https://github.com/python-control/python-control/pull/216))
 * Better support for MIMO systems in `pole()` and `zero()` functions ([PR #205](https://github.com/python-control/python-control/pull/205), [PR #206](https://github.com/python-control/python-control/pull/206))
 * Support for SciPy-1.0.0 updates to the `scipy.signal` module that is used for some python-control functions and support for `numpy` data types (int32, int64, etc) in all python-control functions ([PR #170](https://github.com/python-control/python-control/pull/170))
