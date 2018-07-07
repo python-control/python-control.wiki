@@ -16,7 +16,6 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * Support for static gains (0D state space systems and constant transfer functions) ([PR #104](https://github.com/python-control/python-control/pull/104), [PR #110](https://github.com/python-control/python-control/pull/110), [PR #126](https://github.com/python-control/python-control/pull/126), [PR #129](https://github.com/python-control/python-control/pull/129), [PR #145](https://github.com/python-control/python-control/pull/145))
   * Note: Open issues related to this: [#165](https://github.com/python-control/python-control/issues/165)
 * New functions `obsv` (observable canonical form, [PR #103](https://github.com/python-control/python-control/pull/103)), `augw` and `mixsyn` (mixed sensitivity synthesis, [PR #151](https://github.com/python-control/python-control/pull/151))
-  * Add any additional new functions to this list
 * List of merged [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Amerged+milestone%3A0.8.0+is%3Apr) associated with this release.
   * List of open [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+milestone%3A0.8.0+is%3Apr) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/v0.7.0...0.8.0) associated with this release
