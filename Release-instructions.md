@@ -44,4 +44,5 @@ We assume that the release candidate is in the master branch, with all pull requ
 4. **github**: On the project’s GitHub page, click the releases tab and then press the “Draft a new release” button to create a release from the appropriate tag.
     * Note: github will apparently do this automatically when it sees the tag get posted
     * Make sure to copy the release information to the github release page
-5. **python-control-announce**: Send release announcements to python-control-announce@sourceforge.com
+5. Verify ability to install `slycot` and `control` via pip and conda on your local machine (just to make sure everything "took"
+6. **python-control-announce**: Send release announcements to python-control-announce@sourceforge.com
