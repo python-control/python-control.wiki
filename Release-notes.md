@@ -9,6 +9,7 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 ## python-control 0.8.1
 * List of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.1+is%3Apr+) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/v0.8.0...0.8.1) associated with this release
+
 Pending items:
 * List of [open issues](https://github.com/python-control/python-control/milestone/4) associated with this release
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.8.1+is%3Apr+) associated with this release.
