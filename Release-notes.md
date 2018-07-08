@@ -17,7 +17,6 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
   * Note: Open issues related to this: [#165](https://github.com/python-control/python-control/issues/165)
 * New functions `obsv` (observable canonical form, [PR #103](https://github.com/python-control/python-control/pull/103)), `augw` and `mixsyn` (mixed sensitivity synthesis, [PR #151](https://github.com/python-control/python-control/pull/151))
 * List of merged [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Amerged+milestone%3A0.8.0+is%3Apr) associated with this release.
-  * List of open [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+milestone%3A0.8.0+is%3Apr) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/v0.7.0...0.8.0) associated with this release
 
 # Past releases 
