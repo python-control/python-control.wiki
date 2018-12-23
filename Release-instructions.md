@@ -20,6 +20,7 @@ We assume that the release candidate is in the master branch, with all pull requ
 1. Create an annotated tag in git: 
    * `git tag -a x.y.z -m "python-control version x.y.z"
    * git push --tags
+   * Note: don't use the GitHub release mechanism at this stage (you need an annotated tag, which requires this step)
 2. Mark all pull requests contained in the release with the milestone associated with the release
 3. Update [[release notes]] page:
    * Move release description from `Current release` to `Past releases`
@@ -44,5 +45,5 @@ We assume that the release candidate is in the master branch, with all pull requ
 4. **github**: On the project’s GitHub page, click the releases tab and then press the “Draft a new release” button to create a release from the appropriate tag.
     * Note: github will apparently do this automatically when it sees the tag get posted
     * Make sure to copy the release information to the github release page
-5. Verify ability to install `slycot` and `control` via pip and conda on your local machine (just to make sure everything "took"
+5. Verify ability to install `slycot` and `control` via pip and conda on your local machine (just to make sure everything "took")
 6. **python-control-announce**: Send release announcements to python-control-announce@sourceforge.com
