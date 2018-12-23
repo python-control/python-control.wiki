@@ -22,6 +22,8 @@ Pending items:
 * Indexing of MIMO transfer functions (hungpham2511)
 * Additional small bug fixes (adm78, stertingen)
 * Documentation updates and fixes (joaoantoniocardoso)
+* List of merged [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Amerged+milestone%3A0.8.1+is%3Apr) associated with this release.
+* List of [commits](https://github.com/python-control/python-control/compare/v0.8.0...0.8.1) associated with this release
 
 ## python-control 0.8.0 (7 Jul 2018)
 * Updated and corrected docstrings ([PR #198](https://github.com/python-control/python-control/pull/198), [PR #216](https://github.com/python-control/python-control/pull/216))
