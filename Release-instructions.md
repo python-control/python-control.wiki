@@ -36,6 +36,7 @@ We assume that the release candidate is in the master branch, with all pull requ
       - python make_version.py
       - python setup.py sdist --formats=gztar
       - upload to PyPi using [twine](https://github.com/pypa/twine): twine upload dist/*
+      - log in to PyPi.org as admin and grab the sha256 hash from the download page for later use
 2. **readthedocs**: Log in to the [python-control project page](http://readthedocs.org/projects/python-control/) and go to the `Admin` tab and choose `Versions` from the sidebar.  Make sure the release version is "active" and "public", then set the the default version (top of the page) to be the version just released.
 3. **conda-forge**: Send a PR with the new version number and sha256 hash of the source release to https://github.com/conda-forge/control-feedstock.
     * Fork control-feedstock to your account and make changes in your fork
