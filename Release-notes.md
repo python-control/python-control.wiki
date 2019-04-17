@@ -14,6 +14,7 @@ Pending items:
 * List of [open issues](https://github.com/python-control/python-control/milestone/5) associated with this release
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.8.2+is%3Apr+) associated with this release.
 
+# Current release
 ## python-control 0.8.2 (16 Apr 2019)
 * Fixed a number of small bugs , including discrete time simulations (bnavigator), integer values in state space matrics (don4get), missing zeros on pole/zero plots (Sup3rGeo)
 * First cut at a new step_info() function, similar to MATLAB (joaoantoniocardoso)
@@ -24,7 +25,8 @@ Pending items:
 * List of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.2+is%3Apr+) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/0.8.1..master) associated with this release
 
-# Current release
+# Past releases 
+
 ## python-control 0.8.1 (22 Dec 2018)
 * A new canonical function modal_form can be used to convert a state space system to modal form (ipa-lth)
 * Improved pole placement algorithm place_varga (rabraker)
@@ -44,8 +46,6 @@ Pending items:
 * New functions `obsv` (observable canonical form, [PR #103](https://github.com/python-control/python-control/pull/103)), `augw` and `mixsyn` (mixed sensitivity synthesis, [PR #151](https://github.com/python-control/python-control/pull/151))
 * List of merged [pull requests](https://github.com/python-control/python-control/pulls?q=is%3Amerged+milestone%3A0.8.0+is%3Apr) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/v0.7.0...0.8.0) associated with this release
-
-# Past releases 
 
 ## python-control 0.7.0 (23 Oct 2015)
 * Fixes to docstrings and examples (multiple)
