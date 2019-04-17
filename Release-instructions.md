@@ -18,7 +18,7 @@ We assume that the release candidate is in the master branch, with all pull requ
 ## Tag release
 
 1. Create an annotated tag in git: 
-   * `git tag -a x.y.z -m "python-control version x.y.z"
+   * git tag -a x.y.z -m "python-control version x.y.z"
    * git push --tags
    * Note: don't use the GitHub release mechanism at this stage (you need an annotated tag, which requires this step)
 2. Mark all pull requests contained in the release with the milestone associated with the release
