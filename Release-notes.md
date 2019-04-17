@@ -6,13 +6,23 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
-## python-control 0.8.2
+## python-control 0.8.3
 * List of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.2+is%3Apr+) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/0.8.1..master) associated with this release
 
 Pending items:
 * List of [open issues](https://github.com/python-control/python-control/milestone/5) associated with this release
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.8.2+is%3Apr+) associated with this release.
+
+## python-control 0.8.2 (16 Apr 2019)
+* Fixed a number of small bugs , including discrete time simulations (bnavigator), integer values in state space matrics (don4get), missing zeros on pole/zero plots (Sup3rGeo)
+* First cut at a new step_info() function, similar to MATLAB (joaoantoniocardoso)
+* Added a new function for dynamically setting gain in sisotool (icam0)
+* Anti-stabilizing solutions for Riccati equations are now available (dbacc)
+* Printout out state space systems in Jupyter notebooks now formats using LaTeX (alchemyst)
+* Additional performance and visualiation improvements: _remove_useless_states (adm78), margins on Bode plots ( icam0), improved damping lines in discrete pzmap (Sup3rGeo)
+* List of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.2+is%3Apr+) associated with this release.
+* List of [commits](https://github.com/python-control/python-control/compare/0.8.1..master) associated with this release
 
 # Current release
 ## python-control 0.8.1 (22 Dec 2018)
