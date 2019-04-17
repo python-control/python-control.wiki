@@ -40,6 +40,7 @@ We assume that the release candidate is in the master branch, with all pull requ
 2. **readthedocs**: Log in to the [python-control project page](http://readthedocs.org/projects/python-control/) and go to the `Admin` tab and choose `Versions` from the sidebar.  Make sure the release version is "active" and "public", then set the the default version (top of the page) to be the version just released.
 3. **conda-forge**: Send a PR with the new version number and sha256 hash of the source release to https://github.com/conda-forge/control-feedstock.
     * Fork control-feedstock to your account and make changes in your fork
+       - If you already have the forked code, then 'git pull upstream master'
     * Update `recipe/meta.yml`: change the version number, sha256 hash, and reset the build number to 0
     * If there have been changes to the conda build process, you may need to do more extensive edits to `meta.yaml`
     * Push changes back to your github account and generate a pull request.
