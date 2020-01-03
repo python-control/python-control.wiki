@@ -8,7 +8,7 @@ We assume that the release candidate is in the master branch, with all pull requ
    * Linux: check build status at https://travis-ci.org/python-control/python-control/builds (master)
    * MacOs: check that tests pass on local machine using `python setup test` for Python 2.7 and Python 3.5, with and without Slycot.
    * Verify that all checks pass for all variants
-2. Verify that documentation builds properly (BuildTheDocs)
+2. Verify that documentation builds properly (ReadTheDocs)
    * Check build status at https://readthedocs.org/projects/python-control/builds/
    * Inspect documentation for [latest release](http://python-control.readthedocs.io/en/latest/) to verify that it looks OK
 3. Update the release description in [[release notes]] to capture major changes
