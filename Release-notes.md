@@ -7,26 +7,26 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 
 # Upcoming releases (planned)
 ## python-control 0.8.3
-* New input/output systems module:
-* fix discrete time simulation time step issue 
-* Reorder Gang of Four plots to match FBS 
-* added preliminary version of lqe function, which calculates the gain (sawyerbfuller)
-* Check for symmetric matrices with machine precision (bnavigator)
-* change root precision tolerance and imaginary detection in xferfcn._common_den() (bnavigator)
-* Fixing bug in timeresp.forced_response (adm78)
-* Documentation updates (bnavigator, murrayrm, roryyorke)
-* Improved latex representation for exp format and multi-digit exponents of s or z (bnavigator)
-* Use dict for package/module configuration parameters 
-* update FRD class name to fix MacOS sphinx build problems 
-* initial implementation of differential flatness module 
-* improved unit tests (bnavigator, murrayrm)
-* Add similarity transformation function 
-* Allow np.array or np.matrix for state space matrices, operations 
-* Improve detection of when to add additional points to root_locus 
-* Updated examples to be PEP compliant 
+* New input/output systems module for creating nonlinear systems from individual I/O subsystems, with `find_eqpt`, `input_output_response`, and `linearize` functionality
+* Initial implementation of differential flatness module 
+* Preliminary version of lqe function (sawyerbfuller)
+* New dict-based implementation of user-configurable package/module configuration parameters 
+* Added similarity transformation function 
 * Add 's' and 'z' variable support to tf()
-* Adaptive gain click criterion and zoom bug fix (icam0)
-* Change to code for ctrb and obsv (billtubbs)
+* Fixed discrete time simulation time step issue 
+* Reordered Gang of Four plots to match FBS 
+* Check for symmetric matrices with machine precision (bnavigator)
+* Changed root precision tolerance and imaginary detection in `xferfcn._common_den` (bnavigator)
+* Fixed bug in timeresp.forced_response (adm78)
+* Improved latex representation for exp format and multi-digit exponents of s or z (bnavigator)
+* Update FRD class name to fix MacOS sphinx build problems 
+* Allow np.array or np.matrix for state space matrices, operations 
+* Improved detection of when to add additional points to root_locus 
+* Adaptive gain click criterion and zoom bug fix for `rlocus` (icam0)
+* Improved code for ctrb and obsv (billtubbs)
+* Documentation updates (bnavigator, murrayrm, roryyorke)
+* Updated examples to be PEP compliant 
+* Improved unit tests (bnavigator, murrayrm)
 * List of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.3+is%3Apr+) associated with this release.
 * List of [commits](https://github.com/python-control/python-control/compare/0.8.2..master) associated with this release
 
