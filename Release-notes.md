@@ -8,7 +8,7 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 # Upcoming releases (planned)
 ## python-control 0.8.3
 * New input/output systems module for creating nonlinear systems from individual I/O subsystems, with `find_eqpt`, `input_output_response`, and `linearize` functionality
-* Initial implementation of differential flatness module 
+* Initial implementation of differential flatness module for computing feasible trajectories for differentially flat (nonlinear) systems
 * Preliminary version of lqe function (sawyerbfuller)
 * New dict-based implementation of user-configurable package/module configuration parameters 
 * Added similarity transformation function 
@@ -19,16 +19,16 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * Changed root precision tolerance and imaginary detection in `xferfcn._common_den` (bnavigator)
 * Fixed bug in timeresp.forced_response (adm78)
 * Improved latex representation for exp format and multi-digit exponents of s or z (bnavigator)
-* Update FRD class name to fix MacOS sphinx build problems 
-* Allow np.array or np.matrix for state space matrices, operations 
-* Improved detection of when to add additional points to root_locus 
-* Adaptive gain click criterion and zoom bug fix for `rlocus` (icam0)
+* Renamed `FRD` class name `FrequencyResponseData` to fix MacOS sphinx build problems (`FRD` still defined for backward compatibility`
+* Allow np.array or np.matrix for state space matrices, operations via `use_numpy_matrix`
+* Improved detection of when to add additional points in `root_locus`
+* Adaptive gain click criterion and zoom bug fix for `root_locus` (icam0)
 * Improved code for ctrb and obsv (billtubbs)
 * Documentation updates (bnavigator, murrayrm, roryyorke)
 * Updated examples to be PEP compliant 
-* Improved unit tests (bnavigator, murrayrm)
-* List of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.3+is%3Apr+) associated with this release.
-* List of [commits](https://github.com/python-control/python-control/compare/0.8.2..master) associated with this release
+* Improved unit tests (bnavigator, murrayrm), increased coverage to ~80%
+* Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.3+is%3Apr+) associated with this release.
+* Full list of [commits](https://github.com/python-control/python-control/compare/0.8.2..master) associated with this release
 
 Pending items:
 * List of [open issues](https://github.com/python-control/python-control/milestone/5) associated with this release
