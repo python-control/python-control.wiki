@@ -5,6 +5,7 @@ This wiki contains information for developers of the python-control package.  Us
 Developer documentation:
 * [[Release notes]] - information on past and future releases of the package
 * [[Release instructions]] - what needs to be done to release a new version of the package
+* [[Setup development environment with conda]] - quick start for development
 
 User documentation:
 * [Sourceforge home](http://python-control.sf.net) - home page for the python-control package
