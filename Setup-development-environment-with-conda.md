@@ -14,7 +14,7 @@ conda config --env --set channel_priority strict
 Now install the packages you need.  Depending on what you're doing and how you go about developing and testing, you could add other packages, e.g., IPython or Jupyter Lab.
 
 ```bash
-conda install slycot scipy matplotlib
+conda install slycot scipy matplotlib pytest
 ```
 
 Finally, add your python-control source to the `control-dev` environment.  This command must be run inside your python-control working tree:
@@ -22,3 +22,5 @@ Finally, add your python-control source to the `control-dev` environment.  This 
 ```bash 
 conda develop .
 ```
+
+You can check that everything is OK by running `pytest` in the root of the python-control working tree. 
