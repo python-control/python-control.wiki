@@ -6,13 +6,38 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
-## TBD
+## python-control 0.9.0
 
 Pending items:
-* List of [open issues](https://github.com/python-control/python-control/milestone/6) associated with this release
-* List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.8.4+is%3Apr+) associated with this release.
+* List of [open issues](https://github.com/python-control/python-control/milestone/8) associated with this release
+* List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.9.0) associated with this release.
 
 # Current release
+## python-control 0.8.4 28 Dec 2020)
+* Improved default time vector for time response functions (bnavigator, sawyerbfuller)
+* New `use_legacy_defaults` function to allow compatibility with previous versions (sawyerbfuller)
+* Allow creation of non-proper transfer functions (bnavigator, rlegnain)
+* Added ability to set arrow head length and width option in `nyquist_plot` (geekonloose)
+* Added ability to 'prewarp' the conversion of continuous to discrete-time systems (sawyerbfuller)
+* Added rlocus capability for discrete-time systems (sawyerbfuller)
+* Updated `pzmap` grid to be compatible with `matplotlib` updates (bnavigator)
+* Implement loadable string representation (__repr__) for tf, ss, and frd (repagh)
+* Fixed `margin` computation for discrete time systems (bnavigator)
+* Fixed indexing bug in `bdalg.connect` (sawyerbfuller)
+* Fixed `InterconnectedSystem` naming bugs, improved conventions (samlaf)
+* Fixed `LinearIOSystem` output bug in output function (francescoseccamonte)
+* Fixed bug in `forced_response` that overrode `squeeze` parameter (bnavigator)
+* Use rad/sec for Bode plot in MATLAB bode (was erroneously defaulting to Hertz) (paulvicioso)
+* Removed deprecated `scipy` calls and updated to latest `numpy` (bnavigator)
+* Multiple documentation updates (bnavigator, laurensvalk)
+* New and improved examples for sisotool, pvtol (repagh, samlaf)
+* The `rlocus` function no longer automatically creates a new figure
+* Updated unit tests + switch to pytest (bnavigator, sawyerbfuller)
+* Return type for eigenvalues in `lqe` changed to 1D array (matches `lqr`)
+* Small fixes + documentation updates to `markov`
+* Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.4) associated with this release.
+* Full list of [commits](https://github.com/python-control/python-control/compare/0.8.3..0.8.4) associated with this release
+
 ## python-control 0.8.3 (4 Jan 2020)
 * New input/output systems module for creating nonlinear systems from individual I/O subsystems, with `find_eqpt`, `input_output_response`, and `linearize` functionality
 * Initial implementation of differential flatness module for computing feasible trajectories for differentially flat (nonlinear) systems
