@@ -1,5 +1,3 @@
-# Contributing to the source code
-
 The following details suggested steps for making your own contributions to the project using GitHub
 
 1. Fork on GitHub: login/create an account and click the 'Fork' button at the top right corner of https://github.com/python-control/python-control/.
