@@ -10,4 +10,4 @@ Developer documentation:
 
 User documentation:
 * [Sourceforge home](http://python-control.sf.net) - home page for the python-control package
-* [Package documentation](http://python-control.readthedocs.org/) - latest documentation on [readthedogs.org](http://readthedocs.org)
+* [Package documentation](http://python-control.readthedocs.org/) - latest documentation on [readthedocs.org](http://readthedocs.org)
