@@ -23,7 +23,7 @@ The following details suggested steps for making your own contributions to the p
 
        pytest -v
 
-    (for documentation, run ``make html`` in ``doc`` directory)
+    (for documentation, run ``touch *.rst; make html`` in ``doc`` directory)
 
 7. Commit changes:
 
@@ -49,4 +49,6 @@ The following details suggested steps for making your own contributions to the p
 
 10. Issue pull request to submit your code modifications to Github by going to your fork on Github, clicking Pull Request, and entering a description.
 
-11. Repeat steps 5-9 until feature is complete
+11. Other developers will provide commentary and any suggested improvements on github. Repeat steps 5-9 until feature is complete.
+
+If you have any git troubles such as a merge failure, see this site: https://wiki.diasporafoundation.org/Git_workflow
