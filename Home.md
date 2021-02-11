@@ -11,5 +11,6 @@ Developer documentation:
 * [[Testing conventions]] - constructing unit tests (and examples)
 
 User documentation:
-* [Sourceforge home](http://python-control.sf.net) - home page for the python-control package
+* [Sourceforge home](http://python-control.sf.net) - [obsolete] home page for the python-control package
 * [Package documentation](http://python-control.readthedocs.org/) - latest documentation on [readthedocs.org](http://readthedocs.org)
+* http://python-control.org - "homepage" (currently points to readthedoc)
