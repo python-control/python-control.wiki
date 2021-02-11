@@ -18,6 +18,7 @@ The following details suggested steps for making your own contributions to the p
 5. Write great code.
     - Suggestion: write the tests you would like your code to satisfy before writing the code itself.
       This is known as test-driven development.
+    - See [coding conventions](https://github.com/python-control/python-control/wiki/Coding-conventions) and [testing conventions](https://github.com/python-control/python-control/wiki/Testing-conventions) for more information
 
 6. Run tests and fix as necessary until everything passes:
 
