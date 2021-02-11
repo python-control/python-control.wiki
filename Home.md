@@ -7,6 +7,8 @@ Developer documentation:
 * [[Release instructions]] - what needs to be done to release a new version of the package
 * [[Setup development environment with conda]] - quick start for development
 * [[How to contribute with a pull request]] - How to create a pull request and keep it up to date with the master branch
+* [[Coding conventions]] - naming conventions, docstring format, etc
+* [[Testing conventions]] - constructing unit tests (and examples)
 
 User documentation:
 * [Sourceforge home](http://python-control.sf.net) - home page for the python-control package
