@@ -8,6 +8,10 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 # Upcoming releases (planned)
 ## python-control 0.9.0
 
+Version 0.9.0 of the Python Control Toolbox (python-control) contains a number of enhanced features and changes to functions.  Some of these changes may require modifications to existing user code and, in addition, some default settings have changed that may affect the appearance of plots or operation of certain functions.  
+
+Significant new additions including improvements in the I/O systems modules that allow automatic interconnection of signals having the same name (via the `interconnect` function), generation and plotting of describing functions for closed loop systems with static nonlinearities, and a new optimal control module that allows basic computation of optimal controls (including model predictive controllers).  Some of the changes that may break use code include the deprecation of the NumPy `matrix` type (2D NumPy arrays are used instead), changes in the return value for Nyquist plots (now returns number of encirclements rather than the frequency response), and changes in the processing of return values for time and frequency responses (to make them more consistent).  In many cases, the earlier behavior can be restored by calling `use_legacy_defaults('0.8.4')`.  A full list of additions and changes is described below.
+
 New features
 * Optimal control module, including rudimentary MPC control (#[549](https://github.com/python-control/python-control/pull/549) by murrayrm)
 * Describing functions plots (#[521](https://github.com/python-control/python-control/pull/521) by murrayrm)
