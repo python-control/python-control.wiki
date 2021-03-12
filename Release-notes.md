@@ -24,7 +24,7 @@ New features
 * New dynamics() and output() methods in StateSpace (#[546](https://github.com/python-control/python-control/pull/546) by sawyerbfuller)
 
 Interface changes
-* Switch default state space matrix type to 'array' (instead of 'matrix') (#[480](https://github.com/python-control/python-control/pull/480) by murrayrm, #[486](https://github.com/python-control/python-control/pull/486) by bnavigator)
+* Switch default state space matrix type to 'array' (instead of 'matrix') (#[480](https://github.com/python-control/python-control/pull/480) by murrayrm, #[486](https://github.com/python-control/python-control/pull/486) by bnavigator, #[433](https://github.com/python-control/python-control/pull/433) by sawyerbfuller)
 * Use \_\_call\_\_ instead of evalfr in lti system classes (#[449](https://github.com/python-control/python-control/pull/449) by sawyerbfuller)
 * Default dt is now 0 instead of None (#[431](https://github.com/python-control/python-control/pull/431) by sawyerbfuller, #[490](https://github.com/python-control/python-control/pull/490) by bnavigator)
 * Change default value of statesp.remove_useless_states to False (#[509](https://github.com/python-control/python-control/pull/509) by murrayrm)
