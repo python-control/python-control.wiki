@@ -21,7 +21,9 @@ New features
   * Add summing junction + implicit signal interconnection (#[517](https://github.com/python-control/python-control/pull/517) by murrayrm)
 * Implementation of initial_phase, wrap_phase keywords for bode_plot (#[494](https://github.com/python-control/python-control/pull/494) by murrayrm)
 * Added IPython LaTeX representation method for StateSpace objects (#[450](https://github.com/python-control/python-control/pull/450) by roryyorke)
-* New dynamics() and output() methods in StateSpace (#[546](https://github.com/python-control/python-control/pull/546) by sawyerbfuller)
+* New dynamics() and output() methods in StateSpace (#[566](https://github.com/python-control/python-control/pull/566) by sawyerbfuller)
+* FRD systems can now be created from a discrete time LTI system (#[568](https://github.com/python-control/python-control/pull/568) by bnavigator)
+* Cost and constraints are now allowed for flatsys.point_to_point() (#[569](https://github.com/python-control/python-control/pull/569) by murrayrm)
 
 Interface changes
 * Switch default state space matrix type to 'array' (instead of 'matrix') (#[480](https://github.com/python-control/python-control/pull/480) by murrayrm, #[486](https://github.com/python-control/python-control/pull/486) by bnavigator, #[433](https://github.com/python-control/python-control/pull/433) by sawyerbfuller)
@@ -50,6 +52,7 @@ Improvements, bug fixes
 * Updated markov() to add tranpose keyword + default warning (#[478](https://github.com/python-control/python-control/pull/478) by murrayrm)
 * Fix impulse size for discrete-time impulse response (#[447](https://github.com/python-control/python-control/pull/447) by sawyerbfuller)
 * Extend returnScipySignalLTI() to handle discrete-time systems (#[445](https://github.com/python-control/python-control/pull/445) by bnavigator)
+* Bug fixes and extensions for step_info() (#[555](https://github.com/python-control/python-control/pull/555) by sawyerbfuller, #[567](https://github.com/python-control/python-control/pull/567) by juanodecc)
 
 Additional changes
 * Address NumPy deprecations np.int, np.float (#[539](https://github.com/python-control/python-control/pull/539) by dapperfu, #[548](https://github.com/python-control/python-control/pull/548) by murrayrm)
@@ -57,6 +60,8 @@ Additional changes
 * Link to developer wiki in docs. (#[502](https://github.com/python-control/python-control/pull/502) by sawyerbfuller)
 * Reduce Python 3 testing to speed up Travis CI testing (#[487](https://github.com/python-control/python-control/pull/487) by murrayrm)
 * Refactor the test suite using pytest for array and matrix types (#[438](https://github.com/python-control/python-control/pull/438) by bnavigator)
+* Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.9.0) associated with this release.
+* Full list of [commits](https://github.com/python-control/python-control/compare/0.8.4..0.9.0) associated with this release.
 
 Pending items:
 * List of [open issues](https://github.com/python-control/python-control/milestone/8) associated with this release
