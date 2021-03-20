@@ -52,7 +52,7 @@ Improvements, bug fixes
 * Updated markov() to add tranpose keyword + default warning (#[478](https://github.com/python-control/python-control/pull/478) by murrayrm)
 * Fix impulse size for discrete-time impulse response (#[447](https://github.com/python-control/python-control/pull/447) by sawyerbfuller)
 * Extend returnScipySignalLTI() to handle discrete-time systems (#[445](https://github.com/python-control/python-control/pull/445) by bnavigator)
-* Bug fixes and extensions for step_info() (#[555](https://github.com/python-control/python-control/pull/555) by sawyerbfuller, #[567](https://github.com/python-control/python-control/pull/567) by juanodecc)
+* Bug fixes and extensions for step_info() (#[555](https://github.com/python-control/python-control/pull/555) by sawyerbfuller, #[567](https://github.com/python-control/python-control/pull/567) by juanodecc, #[577](https://github.com/python-control/python-control/pull/577) by bnavigator)
 
 Additional changes
 * Address NumPy deprecations np.int, np.float (#[539](https://github.com/python-control/python-control/pull/539) by dapperfu, #[548](https://github.com/python-control/python-control/pull/548) by murrayrm)
