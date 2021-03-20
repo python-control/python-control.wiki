@@ -13,7 +13,7 @@ Pending items:
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.9.1) associated with this release.
 
 # Current release
-## python-control 0.9.0
+## python-control 0.9.0 (20 Mar 2021)
 
 Version 0.9.0 of the Python Control Toolbox (python-control) contains a number of enhanced features and changes to functions.  Some of these changes may require modifications to existing user code and, in addition, some default settings have changed that may affect the appearance of plots or operation of certain functions.  
 
