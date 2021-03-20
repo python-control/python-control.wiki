@@ -70,6 +70,8 @@ Additional changes
 * Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.9.0) associated with this release.
 * Full list of [commits](https://github.com/python-control/python-control/compare/0.8.4..0.9.0) associated with this release.
 
+# Past releases 
+
 ## python-control 0.8.4 (28 Dec 2020)
 * Improved default time vector for time response functions (bnavigator, sawyerbfuller)
 * New `use_legacy_defaults` function to allow compatibility with previous versions (sawyerbfuller)
@@ -118,8 +120,6 @@ Additional changes
 * Improved unit tests (bnavigator, murrayrm), increased coverage to ~80%
 * Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.8.3+is%3Apr+) associated with this release.
 * Full list of [commits](https://github.com/python-control/python-control/compare/0.8.2..0.8.3) associated with this release
-
-# Past releases 
 
 ## python-control 0.8.2 (16 Apr 2019)
 * Fixed a number of small bugs , including discrete time simulations (bnavigator), integer values in state space matrics (don4get), missing zeros on pole/zero plots (Sup3rGeo)
