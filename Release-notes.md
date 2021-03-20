@@ -68,7 +68,7 @@ Pending items:
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.9.0) associated with this release.
 
 # Current release
-## python-control 0.8.4 28 Dec 2020)
+## python-control 0.8.4 (28 Dec 2020)
 * Improved default time vector for time response functions (bnavigator, sawyerbfuller)
 * New `use_legacy_defaults` function to allow compatibility with previous versions (sawyerbfuller)
 * Allow creation of non-proper transfer functions (bnavigator, rlegnain)
