@@ -6,6 +6,13 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
+## python-control 0.9.1
+
+Pending items:
+* List of [open issues](https://github.com/python-control/python-control/milestone/9) associated with this release
+* List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.9.1) associated with this release.
+
+# Current release
 ## python-control 0.9.0
 
 Version 0.9.0 of the Python Control Toolbox (python-control) contains a number of enhanced features and changes to functions.  Some of these changes may require modifications to existing user code and, in addition, some default settings have changed that may affect the appearance of plots or operation of certain functions.  
@@ -63,11 +70,6 @@ Additional changes
 * Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.9.0) associated with this release.
 * Full list of [commits](https://github.com/python-control/python-control/compare/0.8.4..0.9.0) associated with this release.
 
-Pending items:
-* List of [open issues](https://github.com/python-control/python-control/milestone/8) associated with this release
-* List of [open pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Aopen+milestone%3A0.9.0) associated with this release.
-
-# Current release
 ## python-control 0.8.4 (28 Dec 2020)
 * Improved default time vector for time response functions (bnavigator, sawyerbfuller)
 * New `use_legacy_defaults` function to allow compatibility with previous versions (sawyerbfuller)
