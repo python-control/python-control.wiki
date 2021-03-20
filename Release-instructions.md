@@ -30,7 +30,6 @@ We assume that the release candidate is in the master branch, with all pull requ
 ## Deploy release
 
 1. **pypi**
-   * Build Windows, OS X and Linux version and upload to PyPI \[How?\]
    * Create the source distribution and upload to PyPI: 
       - git clean -xfd
       - python make_version.py
