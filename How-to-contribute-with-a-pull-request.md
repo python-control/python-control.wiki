@@ -54,7 +54,7 @@ The following details suggested steps for making your own contributions to the p
 
 12. To create the next pull request, move to your master branch:
 
-       git checkout master
+        git checkout master
 
     and then go to step 4. 
 
