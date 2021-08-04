@@ -9,7 +9,7 @@ The following details suggested steps for making your own contributions to the p
 
 3. Set up remote `upstream`:
 
-       git remote add upstream https://github.com/python-control/python-control.gi
+       git remote add upstream https://github.com/python-control/python-control.git
 
 4. Start working on a new issue or feature by first creating a new branch with a descriptive name:
 
@@ -24,12 +24,12 @@ The following details suggested steps for making your own contributions to the p
 
        pytest -v
 
-    (for documentation, run ``touch *.rst; make html`` in ``doc`` directory)
+    (for documentation, instead run ``touch *.rst; make html`` in ``doc`` directory)
 
 7. Commit changes:
 
        git add <changed files>
-       git commit -m "commit message"
+       git commit -m "commit message that describes what changed"
 
 8. Update & sync your local code to the upstream version on Github before submitting (especially if it has been a while):
 
@@ -50,6 +50,12 @@ The following details suggested steps for making your own contributions to the p
 
 10. Issue pull request to submit your code modifications to Github by going to your fork on Github, clicking Pull Request, and entering a description.
 
-11. Other developers will provide commentary and any suggested improvements on github. Repeat steps 5-9 until feature is complete.
+11. Other developers will provide commentary and any suggested improvements on Github. Repeat steps 5-9 until feature is complete. When the administrators are happy with your pull request, they will "merge" it into the main repository, congratulations! 
 
-If you have any git troubles such as a merge failure, see this site: https://wiki.diasporafoundation.org/Git_workflow
+12. To create the next pull request, move to your master branch:
+
+       git checkout master
+
+    and then go to step 4. 
+
+If you have any git troubles such as a merge failure, this site has some more background on git: https://wiki.diasporafoundation.org/Git_workflow
