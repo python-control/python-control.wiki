@@ -52,9 +52,9 @@ The following details suggested steps for making your own contributions to the p
 
 11. Other developers will provide commentary and any suggested improvements on Github. Repeat steps 5-9 until feature is complete. When the administrators are happy with your pull request, they will "merge" it into the main repository, congratulations! 
 
-12. To create the next pull request, move to your master branch:
+12. To create the next pull request, move to your master branch, update it to the current upstream version:
 
-        git checkout master
+        git checkout master; git fetch --all; git merge upstream/master
 
     and then go to step 4. 
 
