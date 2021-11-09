@@ -5,7 +5,7 @@ The following details suggested steps for making your own contributions to the p
 2. Clone to computer (Replace [you] with your Github username):
 
        git clone https://github.com/[you]/python-control.git
-       cd python_control
+       cd python-control
 
 3. Set up remote `upstream`:
 
