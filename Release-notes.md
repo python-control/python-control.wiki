@@ -18,7 +18,7 @@ New features:
 * Discrete time LQR and LQE (#[670](https://github.com/python-control/python-control/pull/670) by sawyerbfuller, murrayrm)
 * Remove Python 2.7 support and leverage @ operator (#[679](https://github.com/python-control/python-control/pull/679) by bnavigator)
 * Additional I/O system type conversions (#[672](https://github.com/python-control/python-control/pull/672) by murrayrm)
-* Modify discrete-time contour for nyquist plots to indent around poles (#[668](https://github.com/python-control/python-control/pull/668) by sawyerbfuller)
+* Modify discrete-time contour for Nyquist plots to indent around poles (#[668](https://github.com/python-control/python-control/pull/668) by sawyerbfuller)
 * New PID design function built on sisotool (#[662](https://github.com/python-control/python-control/pull/662) by sawyerbfuller)
 * Check for unused subsystem signals in InterconnectedSystem (#[652](https://github.com/python-control/python-control/pull/652) by roryyorke)
 * New time response data class (#[649](https://github.com/python-control/python-control/pull/649) by murrayrm)
