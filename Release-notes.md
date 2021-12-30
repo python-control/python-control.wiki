@@ -6,9 +6,19 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
+## python-control 0.9.2
+
+Pending items (remove when done):
+* List of [open issues](https://github.com/python-control/python-control/milestone/9) associated with this release
+* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.9.2) associated with this release.
+
 ## python-control 0.9.1
 
-Pending items:
+Additional changes
+* Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.9.1) associated with this release.
+* Full list of [commits](https://github.com/python-control/python-control/compare/0.9.0..0.9.1) associated with this release.
+
+Pending items (remove when done):
 * List of [open issues](https://github.com/python-control/python-control/milestone/9) associated with this release
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.9.1) associated with this release.
 
