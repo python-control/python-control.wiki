@@ -4,8 +4,8 @@ This page contains the information that you need in order to make a release of t
 
 We assume that the release candidate is in the master branch, with all pull requests associated with the release merged.
 
-1. Verify that all unit tests execute properly (Travis CI + local)
-   * Linux: check build status at https://travis-ci.org/python-control/python-control/builds (master)
+1. Verify that all unit tests execute properly (GitHub Actions + local)
+   * Linux: check build status at https://github.com/python-control/python-control/actions
    * MacOs: check that tests pass on local machine using `pytest` for Python 3.x, with and without Slycot.
    * Verify that all checks pass for all variants
 2. Verify that documentation builds properly (ReadTheDocs)
