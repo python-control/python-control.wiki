@@ -12,7 +12,8 @@ Pending items (remove when done):
 * List of [open issues](https://github.com/python-control/python-control/milestone/9) associated with this release
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.9.2) associated with this release.
 
-## python-control 0.9.1
+# Current release
+## python-control 0.9.1 (31 Dec 2021)
 
 New features:
 * Add optimization to flat systems trajectory generation (#[569](https://github.com/python-control/python-control/pull/569) by murrayrm)
@@ -64,7 +65,9 @@ Additional changes:
 * Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.9.1) associated with this release.
 * Full list of [commits](https://github.com/python-control/python-control/compare/0.9.0..0.9.1) associated with this release.
 
-# Current release
+# Past releases 
+
+
 ## python-control 0.9.0 (20 Mar 2021)
 
 Version 0.9.0 of the Python Control Toolbox (python-control) contains a number of enhanced features and changes to functions.  Some of these changes may require modifications to existing user code and, in addition, some default settings have changed that may affect the appearance of plots or operation of certain functions.  
@@ -121,8 +124,6 @@ Additional changes
 * Refactor the test suite using pytest for array and matrix types (#[438](https://github.com/python-control/python-control/pull/438) by bnavigator)
 * Full list of [merged pull requests](https://github.com/python-control/python-control/pulls?utf8=✓&q=is%3Amerged+milestone%3A0.9.0) associated with this release.
 * Full list of [commits](https://github.com/python-control/python-control/compare/0.8.4..0.9.0) associated with this release.
-
-# Past releases 
 
 ## python-control 0.8.4 (28 Dec 2020)
 * Improved default time vector for time response functions (bnavigator, sawyerbfuller)
