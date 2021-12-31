@@ -15,6 +15,8 @@ Pending items (remove when done):
 # Current release
 ## python-control 0.9.1 (31 Dec 2021)
 
+This is a minor release that includes new functionality for discrete time systems (dlqr, dlqe, drss), flat systems (optimization and constraints), a new time response data class, and many individual improvements and bug fixes.
+
 New features:
 * Add optimization to flat systems trajectory generation (#[569](https://github.com/python-control/python-control/pull/569) by murrayrm)
 * Return a discrete time system with drss() (#[589](https://github.com/python-control/python-control/pull/589) by bnavigator)
