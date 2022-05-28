@@ -9,7 +9,7 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 ## python-control 0.9.3
 
 Pending items (remove when done):
-* List of [open issues](https://github.com/python-control/python-control/milestone/10) associated with this release
+* List of [open issues](https://github.com/python-control/python-control/milestone/11) associated with this release
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.9.3) associated with this release.
 
 # Current release
