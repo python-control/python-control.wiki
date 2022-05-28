@@ -28,7 +28,7 @@ We assume that the release candidate is in the master branch, with all pull requ
 
 ## Deploy release
 
-1. **github**: On the project’s GitHub page, click the releases tab and then press the “Draft a new release” button to create a release from the appropriate tag.
+1. **github**: On the project’s GitHub page, click the [releases](https://github.com/python-control/python-control/releases) tab and then press the “Draft a new release” button to create a release from the appropriate tag.
     * Note: github may do this automatically when it sees the tag get posted
     * Use "Auto-generate release notes" to generate draft release notes; edit for style and consistency 
 2. **pypi**
