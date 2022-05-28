@@ -40,7 +40,7 @@ We assume that the release candidate is in the master branch, with all pull requ
       - log in to PyPi.org as admin and grab the sha256 hash from the download page for later use
 3. **conda-forge**: Send a PR with the new version number and sha256 hash of the source release to https://github.com/conda-forge/control-feedstock.
     * Fork control-feedstock to your account and make changes in your fork
-       - If you already have the forked code, then 'git pull upstream master'
+       - If you already have the forked code, then 'git pull upstream main'
     * Update `recipe/meta.yml`: change the version number, sha256 hash, and reset the build number to 0
     * If there have been changes to the conda build process, you may need to do more extensive edits to `meta.yaml`
     * Push changes back to your github account and generate a pull request.
