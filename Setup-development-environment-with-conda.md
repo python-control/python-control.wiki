@@ -8,13 +8,13 @@ First, create the environment.  `control-dev` is the environment name, which you
 conda create -n control-dev
 conda activate control-dev
 conda config --env --add channels conda-forge
-conda config --env --set channel_priority strict
+conda config --env --set channel_priority strict 
 ```
 
 Now install the packages you need.  Depending on what you're doing and how you go about developing and testing, you could add other packages, e.g., IPython or Jupyter Lab.
 
 ```bash
-conda install slycot scipy matplotlib pytest pytest-timeout
+conda install slycot scipy matplotlib pytest pytest-timeout conda-build
 ```
 
 Finally, add your python-control source to the `control-dev` environment.  This command must be run inside your python-control working tree:
