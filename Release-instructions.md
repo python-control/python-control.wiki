@@ -16,7 +16,7 @@ We assume that the release candidate is in the master branch, with all pull requ
    * Check build status at https://readthedocs.org/projects/python-control/builds/
        - Look at entry for html to make sure there are no warnings that need to be fixed
    * Inspect documentation for [latest release](http://python-control.readthedocs.io/en/latest/) to verify that it looks OK
-       - Note: current version of readthedocs is [not rendering bullet lists correctly](https://stackoverflow.com/questions/67542699/readthedocs-sphinx-not-rendering-bullet-list-from-rst-file)
+       - <s>Note: current version of readthedocs is [not rendering bullet lists correctly](https://stackoverflow.com/questions/67542699/readthedocs-sphinx-not-rendering-bullet-list-from-rst-file)</s> (fixed in PR #817)
 
 ## Tag release
 
