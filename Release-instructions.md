@@ -5,8 +5,10 @@ This page contains the information that you need in order to make a release of t
 We assume that the release candidate is in the master branch, with all pull requests associated with the release merged.
 
 1. Verify that all unit tests execute properly (GitHub Actions + local)
-   * Linux: check build status at https://github.com/python-control/python-control/actions: look at conda-based test with and without slycot to make sure there are no unexpected warnings
-   * MacOs: check that tests pass on local machine using `pytest` for Python 3.x, with and without Slycot.
+   * Linux: check build status at https://github.com/python-control/python-control/actions
+       - look at conda-based test with and without slycot to make sure there are no unexpected warnings
+       - run `os-blas-test-matrix` workflow to make sure everything works on various platforms
+   * Local (optional): check that tests pass on local machine using `pytest` for Python 3.x, with and without Slycot.
        - `pytest`: should have no errors or warnings
        - `PYTHON_CONTROL_ARRAY_AND_MATRIX=1 pytest`: should have no errors or warnings
        - `cd examples; PYTHONPATH=.. ./run_examples.sh`: should exit with 'All examples ran successfully'
