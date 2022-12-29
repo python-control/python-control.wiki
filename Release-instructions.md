@@ -49,7 +49,7 @@ We assume that the release candidate is in the master branch, with all pull requ
     * Once checks are complete (and successful), merge pull request
 4. **readthedocs**: Log in to the [python-control project page](http://readthedocs.org/projects/python-control/) and go to the `Admin` tab and choose `Versions` from the sidebar.  Make sure the release version is "active" and "public" and that it builds properly (new build will trigger when release version is marked as active). One the build is complete, set the the default version (Admin -> Advanced Projects Setting) to be the version just released and remove "active" setting from older versions.
     * Currently maintaining the last version (0.x), last major release (0.x.y), and last minor releases (0.x.y.z)
-    * Create a branch for the version so that source code links go to the right place.
+    * Confirm that source code links work and send you to the right version of the code
 5. Update [[release notes]] page:
    * Move release description from `Current release` to `Past releases`
    * Move release documentation for specified release from `Upcoming releases` to `Current release`
