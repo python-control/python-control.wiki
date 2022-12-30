@@ -36,8 +36,8 @@ We assume that the release candidate is in the master branch, with all pull requ
 2. **pypi**
    * Create the source distribution and upload to PyPI: 
       - git clean -xfd
-      - python make_version.py
-      - python setup.py sdist --formats=gztar
+      - Generate the version file: python -m setuptools_scm
+      - Generate the souce distribution: python -m build
       - upload to PyPi using [twine](https://github.com/pypa/twine): twine upload dist/*
       - log in to PyPi.org as admin and grab the sha256 hash from the download page for later use
 3. **conda-forge**: Send a PR with the new version number and sha256 hash of the source release to https://github.com/conda-forge/control-feedstock.
