@@ -12,7 +12,7 @@ We assume that the release candidate is in the master branch, with all pull requ
        - `pytest`: should have no errors or warnings
        - `PYTHON_CONTROL_ARRAY_AND_MATRIX=1 pytest`: should have no errors or warnings
        - `cd examples; PYTHONPATH=.. ./run_examples.sh`: should exit with 'All examples ran successfully'
-       - `PYTHONPATH=.. ./examples/run_notebooks`: should exit with 'All examples ran successfully'
+       - `PYTHONPATH=.. ./run_notebooks.py`: should exit with 'All examples ran successfully'
    * Verify that all checks pass for all variants
 2. Verify that documentation builds properly (ReadTheDocs)
    * Check build status at https://readthedocs.org/projects/python-control/builds/
