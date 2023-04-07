@@ -31,9 +31,9 @@ The following details suggested steps for making your own contributions to the p
        git add <changed files>
        git commit -m "commit message that describes what changed"
 
-8. Update & sync your local code to the upstream version on Github before submitting (especially if it has been a while):
+8. Update & sync your local code to the upstream version on Github before submitting (especially if it has been a while). First go to your local branch on github.com and click `sync fork` at the top right of the screen. Then:
 
-       git checkout master; git fetch --all; git merge upstream/master
+       git checkout master; git fetch --all; git merge origin/master
        git push
 
     and then bring those changes into your branch:
