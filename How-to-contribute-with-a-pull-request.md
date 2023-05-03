@@ -33,12 +33,12 @@ The following details suggested steps for making your own contributions to the p
 
 8. Update & sync your local code to the upstream version on Github before submitting (especially if it has been a while). First go to your local branch on github.com and click `sync fork` at the top right of the screen. Then:
 
-       git checkout master; git fetch --all; git merge origin/master
+       git checkout main; git fetch --all; git merge origin/main
        git push
 
     and then bring those changes into your branch:
 
-       git checkout <my-new-branch-name>; git rebase master
+       git checkout <my-new-branch-name>; git rebase main
 
 9. Push your branch to GitHub:
 
@@ -52,9 +52,9 @@ The following details suggested steps for making your own contributions to the p
 
 11. Other developers will provide commentary and any suggested improvements on Github. Repeat steps 5-9 until feature is complete. When the administrators are happy with your pull request, they will "merge" it into the main repository, congratulations! 
 
-12. To create the next pull request, move to your master branch, update it to the current upstream version:
+12. To create the next pull request, move to your main branch, update it to the current upstream version:
 
-        git checkout master; git fetch --all; git merge upstream/master
+        git checkout main; git fetch --all; git merge upstream/main
 
     and then go to step 4. 
 
