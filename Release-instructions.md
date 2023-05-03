@@ -2,7 +2,7 @@ This page contains the information that you need in order to make a release of t
 
 ## Test release candidate
 
-We assume that the release candidate is in the master branch, with all pull requests associated with the release merged.
+We assume that the release candidate is in the main branch, with all pull requests associated with the release merged.
 
 1. Verify that all unit tests execute properly (GitHub Actions + local)
    * Linux: check build status at https://github.com/python-control/python-control/actions
@@ -22,7 +22,7 @@ We assume that the release candidate is in the master branch, with all pull requ
 
 ## Tag release
 
-1. Create an annotated tag in git (in master branch in GitHub repository): 
+1. Create an annotated tag in git (in main branch in GitHub repository): 
    * git tag -a x.y.z -m "python-control version x.y.z"
    * git push --tags
    * Note: don't use the GitHub release mechanism at this stage (you need an annotated tag, which requires this step)
