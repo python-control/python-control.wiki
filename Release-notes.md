@@ -6,13 +6,23 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
-## python-control 0.9.4
+## python-control 0.10.0
 
 Pending items (remove when done):
-* List of [open issues](https://github.com/python-control/python-control/milestone/11) associated with this release
-* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.9.4) associated with this release.
+* List of [open issues](https://github.com/python-control/python-control/milestone/12) associated with this release
+* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.0) associated with this release.
+
 
 # Current release
+## python-control 0.9.4 (9 Jun 2023)
+
+This release has a number of bug fixes and small enhancements.
+
+Full list of changes: https://github.com/python-control/python-control/releases/tag/0.9.4
+
+Detailed changelog: https://github.com/python-control/python-control/compare/0.9.3...0.9.4
+
+# Past releases 
 ## python-control 0.9.3 (31 Dec 2022)
 
 This release adds support for collocation in finding optimal trajectories ([#799](https://github.com/python-control/python-control/pull/799)), adds the ability to compute optimal trajectories for flat systems ([#763](https://github.com/python-control/python-control/pull/763)) adds support for passivity indices and passivity tests for discrete time systems ([#750](https://github.com/python-control/python-control/pull/750)), and includes support for gain scheduling (in `create_statefbk_iosystem`, #[827](https://github.com/python-control/python-control/pull/827)).  Setup is now done using setuptools (`pip install .` instead of `python setup.py install`).
@@ -21,7 +31,6 @@ Full list of changes: https://github.com/python-control/python-control/releases/
 
 Detailed changelog: https://github.com/python-control/python-control/compare/0.9.2...0.9.3
 
-# Past releases 
 ## python-control 0.9.2 (28 May 2022)
 
 This is a minor release that includes 
