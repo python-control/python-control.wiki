@@ -16,7 +16,7 @@ Pending items (remove when done):
 # Current release
 ## python-control 0.9.4 (9 Jun 2023)
 
-This release adds functions for optimization-based estimation and moving horizon estimation ([#877](https://github.com/python-control/python-control/pull/877)), as well a number of bug fixes, small enhancements, and updated documentation.
+This release adds functions for optimization-based estimation and moving horizon estimation ([#877](https://github.com/python-control/python-control/pull/877)), better handling of system and signal names ([#857](https://github.com/python-control/python-control/pull/857), [#892](https://github.com/python-control/python-control/pull/892), [#884](https://github.com/python-control/python-control/pull/884)) as well a number of bug fixes, small enhancements, and updated documentation.
 
 Full list of changes: https://github.com/python-control/python-control/releases/tag/0.9.4
 
