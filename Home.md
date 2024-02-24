@@ -6,7 +6,7 @@ Developer documentation:
 * [[Release notes]] - information on past and future releases of the package
 * [[Release instructions]] - what needs to be done to release a new version of the package
 * [[Setup development environment with conda]] - quick start for development
-* [[How to contribute with a pull request]] - How to create a pull request and keep it up to date with the master branch
+* [[How to contribute with a pull request]] - How to create a pull request and keep it up to date with the main branch
 * [[Coding conventions]] - naming conventions, docstring format, etc
 * [[Testing conventions]] - constructing unit tests (and examples)
 
