@@ -6,14 +6,23 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
-## python-control 0.10.0
+## python-control 0.10.1
 
 Pending items (remove when done):
-* List of [open issues](https://github.com/python-control/python-control/milestone/14) associated with this release
-* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.0) associated with this release.
+* List of [open issues](https://github.com/python-control/python-control/milestone/15) associated with this release
+* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.1) associated with this release.
 
 
 # Current release
+## python-control 0.10.0 (31 Mar 2024)
+This release changes the interface for plotting to use a "response/plot" design pattern ([#920](https://github.com/python-control/python-control/pull/920), [#924](https://github.com/python-control/python-control/pull/924), [#953](https://github.com/python-control/python-control/pull/953)), adds multivariable interconnect functionality ([#881](https://github.com/python-control/python-control/pull/881)), restructures I/O system classes ([#916](https://github.com/python-control/python-control/pull/916)), and adds the norm() function to compute input/output system norms ([#971](https://github.com/python-control/python-control/pull/971)).  A number of other smaller enhancements, bug fixes, and updates to documentation and examples are also included.
+
+**Note:** This release may break code that was using v0.9.4 or earlier.  In addition, the `matrix` class in NumPy is no longer supported, and Python 3.10 or higher is required.
+
+Full list of changes: https://github.com/python-control/python-control/releases/tag/0.10.0
+
+Detailed changelog: https://github.com/python-control/python-control/compare/0.9.4...0.10.0
+
 ## python-control 0.9.4 (9 Jun 2023)
 
 This release adds functions for optimization-based estimation and moving horizon estimation ([#877](https://github.com/python-control/python-control/pull/877)), better handling of system and signal names ([#857](https://github.com/python-control/python-control/pull/857), [#892](https://github.com/python-control/python-control/pull/892), [#884](https://github.com/python-control/python-control/pull/884)) as well a number of bug fixes, small enhancements, and updated documentation.
