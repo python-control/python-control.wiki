@@ -6,14 +6,21 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
-## python-control 0.10.1
+## python-control 0.10.2
 
 Pending items (remove when done):
-* List of [open issues](https://github.com/python-control/python-control/milestone/15) associated with this release
-* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.1) associated with this release.
-
+* List of [open issues](https://github.com/python-control/python-control/milestone/16) associated with this release
+* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.2) associated with this release.
 
 # Current release
+## python-control 0.10.1
+This release provides a number of updates to the plotting functions to make the interface more uniform between the various types of control plots (including the use of the ControlPlot object as the return type for all _plot functions ([#1034](https://github.com/python-control/python-control/pull/1034)), adds slice access for state space models ([#1012](https://github.com/python-control/python-control/pull/1012)), includes new tools for model identification from data ([#1022](https://github.com/python-control/python-control/pull/1022), [#1024](https://github.com/python-control/python-control/pull/1024)), as well as compatibility with NumPy 2.0 ([#994](https://github.com/python-control/python-control/pull/994)).  A number of other smaller enhancements, bug fixes, and updates to documentation and examples are also included.
+
+Full list of changes: https://github.com/python-control/python-control/releases/tag/0.10.1
+
+Detailed changelog: https://github.com/python-control/python-control/compare/0.10.0...0.10.1
+
+# Past releases 
 ## python-control 0.10.0 (31 Mar 2024)
 This release changes the interface for plotting to use a "response/plot" design pattern ([#920](https://github.com/python-control/python-control/pull/920), [#924](https://github.com/python-control/python-control/pull/924), [#953](https://github.com/python-control/python-control/pull/953)), adds multivariable interconnect functionality ([#881](https://github.com/python-control/python-control/pull/881)), restructures I/O system classes ([#916](https://github.com/python-control/python-control/pull/916)), and adds the norm() function to compute input/output system norms ([#971](https://github.com/python-control/python-control/pull/971)).  A number of other smaller enhancements, bug fixes, and updates to documentation and examples are also included.
 
@@ -31,7 +38,6 @@ Full list of changes: https://github.com/python-control/python-control/releases/
 
 Detailed changelog: https://github.com/python-control/python-control/compare/0.9.3.post2...0.9.4
 
-# Past releases 
 ## python-control 0.9.3 (31 Dec 2022)
 
 This release adds support for collocation in finding optimal trajectories ([#799](https://github.com/python-control/python-control/pull/799)), adds the ability to compute optimal trajectories for flat systems ([#763](https://github.com/python-control/python-control/pull/763)) adds support for passivity indices and passivity tests for discrete time systems ([#750](https://github.com/python-control/python-control/pull/750)), and includes support for gain scheduling (in `create_statefbk_iosystem`, #[827](https://github.com/python-control/python-control/pull/827)).  Setup is now done using setuptools (`pip install .` instead of `python setup.py install`).
