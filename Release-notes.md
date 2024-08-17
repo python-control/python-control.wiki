@@ -13,7 +13,7 @@ Pending items (remove when done):
 * List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.2) associated with this release.
 
 # Current release
-## python-control 0.10.1
+## python-control 0.10.1 (17 Aug 2024)
 This release provides a number of updates to the plotting functions to make the interface more uniform between the various types of control plots (including the use of the ControlPlot object as the return type for all _plot functions ([#1034](https://github.com/python-control/python-control/pull/1034)), adds slice access for state space models ([#1012](https://github.com/python-control/python-control/pull/1012)), includes new tools for model identification from data ([#1022](https://github.com/python-control/python-control/pull/1022), [#1024](https://github.com/python-control/python-control/pull/1024)), as well as compatibility with NumPy 2.0 ([#994](https://github.com/python-control/python-control/pull/994)).  A number of other smaller enhancements, bug fixes, and updates to documentation and examples are also included.
 
 Full list of changes: https://github.com/python-control/python-control/releases/tag/0.10.1
