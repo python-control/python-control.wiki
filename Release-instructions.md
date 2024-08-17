@@ -34,8 +34,8 @@ We assume that the release candidate is in the main branch, with all pull reques
     * Use "Auto-generate release notes" to generate draft release notes; edit for style and consistency 
 2. **pypi**
    * Install setuptools_scm and build tools, if needed
-      - python3 -m pip install --upgrade setuptools_scm
-      - python3 -m pip install --upgrade build
+      - python -m pip install --upgrade pip
+      - python -m pip install --upgrade build, setuptools_scm, twine
    * Create the source distribution and upload to PyPI: 
       - git clean -xfd
       - Generate the version file: python -m setuptools_scm
