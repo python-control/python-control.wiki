@@ -10,7 +10,6 @@ We assume that the release candidate is in the main branch, with all pull reques
        - run `os-blas-test-matrix` workflow to make sure everything works on various platforms
    * Local (optional): check that tests pass on local machine using `pytest` for Python 3.x, with and without Slycot.
        - `pytest`: should have no errors or warnings
-       - `PYTHON_CONTROL_ARRAY_AND_MATRIX=1 pytest`: should have no errors or warnings
        - `cd examples; PYTHONPATH=.. ./run_examples.sh`: should exit with 'All examples ran successfully'
        - `PYTHONPATH=.. ./run_notebooks.py`: should exit with 'All examples ran successfully'
    * Verify that all checks pass for all variants
