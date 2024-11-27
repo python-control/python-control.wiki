@@ -9,7 +9,7 @@ You should also take a look at the [testing conventions](https://github.com/pyth
 
 * Function names are lower case, with underscores between words.
 
-* Function that carry out an action on an object and return a new object (or set of values) are written in verb form.  Examples: `find_eqpt`, `solve_ocp`.
+* Functions that carry out an action on an object and return a new object (or set of values) are written in verb form.  Examples: `find_operating_point`, `solve_ocp`.
 
 * Functions that generate plots should end in `_plot`.  Examples: `bode_plot`, `nyquist_plot`.
 
