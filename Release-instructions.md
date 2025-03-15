@@ -52,6 +52,12 @@ We assume that the release candidate is in the main branch, with all pull reques
     * Push changes back to your github account and generate a pull request.
     * Once checks are complete (and successful), merge pull request
 4. **readthedocs**: Log in to the [python-control project page](http://readthedocs.org/projects/python-control/) and go to the `Admin` tab and choose `Versions` from the sidebar.  Make sure the release version is "active" and "public" and that it builds properly (new build will trigger when release version is marked as active). One the build is complete and looks OK, set the the default version (Admin -> Advanced Projects Setting) to be the version just released and remove "active" setting from older versions.
+    * Update the stable branch to match the latest release (required as long as major version is < 1):
+      ```
+      git checkout stable
+      git merge 0.x.y
+      git push
+      ```
     * If math images don't render properly, try this:
         - Set up an exact redirect from `/en/<ver>/generated/_images/*` to `/en/<ver>/_images/:splat` to fix a bug in the way math images are handled in generated pages.
         - Set up an exact redirect from `/en/<ver>/examples/_images/math/*` to `/en/<ver>/_images/math/:splat` to handle math created in Jupyter notebooks
