@@ -6,13 +6,21 @@ Release naming conventions: starting with release 0.7.0, we use the major.minor.
 * The major number is incremented when there are significant jumps in functionality such as changing the framework which could cause incompatibility with interfacing systems
 
 # Upcoming releases (planned)
-## python-control 0.10.2
+## python-control 0.10.3
 
 Pending items (remove when done):
-* List of [open issues](https://github.com/python-control/python-control/milestone/16) associated with this release
-* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.2) associated with this release.
+* List of [open issues](https://github.com/python-control/python-control/milestone/17) associated with this release
+* List of [open pull requests](https://github.com/python-control/python-control/pulls?q=is%3Aopen+is%3Apr+milestone%3A0.10.3) associated with this release.
 
 # Current release
+## python-control 0.10.2
+
+This release includes numerous bug fixes and improvements, with major changes such as a substantial reorganization of the documentation into a User Guide and Reference Manual, more consistent and complete docstrings, and support for referencing signals and subsystems by name as well as by index. Phase plane plots now use matplotlib’s streamplot for better visuals. New functions include [combine_tf](https://python-control.readthedocs.io/en/0.10.2/generated/control.combine_tf.html#control.combine_tf) and [split_tf](https://python-control.readthedocs.io/en/0.10.2/generated/control.split_tf.html#control.split_tf) for MIMO/SISO conversion and [disk_margins](https://python-control.readthedocs.io/en/0.10.2/generated/control.disk_margins.html#control.disk_margins) for stability analysis. Additional improvements include consistent keyword usage, expanded LTI system methods for plotting and responses, better error messages, and legacy aliases to maintain backward compatibility.
+
+Full list of changes: https://github.com/python-control/python-control/releases/tag/0.10.2
+
+Detailed changelog: https://github.com/python-control/python-control/compare/0.10.1...0.10.2
+
 ## python-control 0.10.1 (17 Aug 2024)
 This release provides a number of updates to the plotting functions to make the interface more uniform between the various types of control plots (including the use of the ControlPlot object as the return type for all _plot functions ([#1034](https://github.com/python-control/python-control/pull/1034)), adds slice access for state space models ([#1012](https://github.com/python-control/python-control/pull/1012)), includes new tools for model identification from data ([#1022](https://github.com/python-control/python-control/pull/1022), [#1024](https://github.com/python-control/python-control/pull/1024)), as well as compatibility with NumPy 2.0 ([#994](https://github.com/python-control/python-control/pull/994)).  A number of other smaller enhancements, bug fixes, and updates to documentation and examples are also included.
 
