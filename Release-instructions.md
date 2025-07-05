@@ -42,7 +42,7 @@ We assume that the release candidate is in the main branch, with all pull reques
       - Generate the souce distribution: python -m build
       - upload to PyPi using [twine](https://github.com/pypa/twine): twine upload dist/*
           * Note that you may need to modify this to use an API token: https://pypi.org/help/#apitoken
-          * twine upload --username __token__ --password pypi-<token> dist/*
+          * twine upload --username \_\_token\_\_ --password pypi-<token> dist/*
       - log in to PyPi.org as admin and grab the sha256 hash from the download page for later use
 3. **conda-forge**: Send a PR with the new version number and sha256 hash of the source release to https://github.com/conda-forge/control-feedstock.
     * Fork control-feedstock to your account and make changes in your fork
