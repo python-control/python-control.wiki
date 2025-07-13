@@ -1,3 +1,11 @@
+**THIS PAGE IS OBSOLETE**
+
+Use https://python-control.readthedocs.io/en/stable/develop.html instead.
+
+----
+
+OLD CONTENTS:
+
 This page contains guidelines for coding conventions in python-control.
 
 * We currently use [PEP8](https://www.python.org/dev/peps/pep-0008/) naming conventions as a baseline.
